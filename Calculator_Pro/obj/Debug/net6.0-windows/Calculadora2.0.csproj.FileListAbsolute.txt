@@ -1,0 +1,53 @@
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.exe
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.deps.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.runtimeconfig.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.csproj.AssemblyReference.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.csproj.GenerateResource.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.AssemblyInfoInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.AssemblyInfo.cs
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.csproj.CoreCompileInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\refint\Calculadora2.0.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.genruntimeconfig.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\ref\Calculadora2.0.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2._0.Calculadora.resources
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2._0.FormLista.resources
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.exe
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.deps.json
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.runtimeconfig.json
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.dll
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.pdb
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.csproj.AssemblyReference.cache
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2._0.Calculadora.resources
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2._0.FormLista.resources
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.csproj.GenerateResource.cache
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.AssemblyInfoInputs.cache
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.AssemblyInfo.cs
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.csproj.CoreCompileInputs.cache
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.dll
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\refint\Calculadora2.0.dll
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.pdb
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.genruntimeconfig.cache
+C:\Users\alunotemp\Documents\AndrePastaTUDO\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\ref\Calculadora2.0.dll
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.exe
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.deps.json
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.runtimeconfig.json
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.dll
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\bin\Debug\net6.0-windows\Calculadora2.0.pdb
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2._0.Calculadora.resources
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2._0.FormLista.resources
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.csproj.GenerateResource.cache
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.AssemblyInfoInputs.cache
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.AssemblyInfo.cs
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.csproj.CoreCompileInputs.cache
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.dll
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\refint\Calculadora2.0.dll
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.pdb
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\Calculadora2.0.genruntimeconfig.cache
+C:\Users\andremendes-ieg\OneDrive - Instituto Germinare\Documentos\AndreOneDrive\AndrePastaTUDO\AndreAno1\AndreJBS\C#\Calculadora2.0\Calculadora2.0\obj\Debug\net6.0-windows\ref\Calculadora2.0.dll

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "w1EDH1BlKddxEhJLrvDA0ZjLuE3VRUkr8G81exqEuhCz2xXUI/MHv4XTPuiB6iXBm7K2n6XKmqdfZV9riflnkw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\andremendes-ieg\\OneDrive - Instituto Germinare\\Documentos\\AndreOneDrive\\AndrePastaTUDO\\AndreAno1\\AndreJBS\\C#\\Calculadora2.0\\Calculadora2.0\\Calculadora2.0.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\andremendes-ieg\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.29\\microsoft.windowsdesktop.app.ref.6.0.29.nupkg.sha512",
+    "C:\\Users\\andremendes-ieg\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.29\\microsoft.netcore.app.ref.6.0.29.nupkg.sha512",
+    "C:\\Users\\andremendes-ieg\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.29\\microsoft.aspnetcore.app.ref.6.0.29.nupkg.sha512",
+    "C:\\Users\\andremendes-ieg\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.29\\microsoft.netcore.app.host.win-x64.6.0.29.nupkg.sha512"
+  ],
+  "logs": []
+}

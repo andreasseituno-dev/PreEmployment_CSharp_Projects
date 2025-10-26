@@ -1,0 +1,15 @@
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\bin\Debug\net6.0\ConsoleCalculadora.exe
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\bin\Debug\net6.0\ConsoleCalculadora.deps.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\bin\Debug\net6.0\ConsoleCalculadora.runtimeconfig.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\bin\Debug\net6.0\ConsoleCalculadora.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\bin\Debug\net6.0\ConsoleCalculadora.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ConsoleCalculadora.csproj.AssemblyReference.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ConsoleCalculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ConsoleCalculadora.AssemblyInfoInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ConsoleCalculadora.AssemblyInfo.cs
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ConsoleCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ConsoleCalculadora.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\refint\ConsoleCalculadora.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ConsoleCalculadora.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ConsoleCalculadora.genruntimeconfig.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\ConsoleCalculadora\ConsoleCalculadora\obj\Debug\net6.0\ref\ConsoleCalculadora.dll

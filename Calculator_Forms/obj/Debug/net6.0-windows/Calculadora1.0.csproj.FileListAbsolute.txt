@@ -1,0 +1,17 @@
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\bin\Debug\net6.0-windows\Calculadora1.0.exe
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\bin\Debug\net6.0-windows\Calculadora1.0.deps.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\bin\Debug\net6.0-windows\Calculadora1.0.runtimeconfig.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\bin\Debug\net6.0-windows\Calculadora1.0.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\bin\Debug\net6.0-windows\Calculadora1.0.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.csproj.AssemblyReference.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.csproj.GenerateResource.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.AssemblyInfoInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.AssemblyInfo.cs
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.csproj.CoreCompileInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\refint\Calculadora1.0.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1.0.genruntimeconfig.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\ref\Calculadora1.0.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Calculadora1.0\Calculadora1.0\obj\Debug\net6.0-windows\Calculadora1._0.Calculadora1.resources

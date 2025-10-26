@@ -1,0 +1,17 @@
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\bin\Debug\net6.0-windows\Ivan-Parte.exe
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\bin\Debug\net6.0-windows\Ivan-Parte.deps.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\bin\Debug\net6.0-windows\Ivan-Parte.runtimeconfig.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\bin\Debug\net6.0-windows\Ivan-Parte.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\bin\Debug\net6.0-windows\Ivan-Parte.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.csproj.AssemblyReference.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan_Parte.Form1.resources
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.csproj.GenerateResource.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.AssemblyInfoInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.AssemblyInfo.cs
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.csproj.CoreCompileInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\refint\Ivan-Parte.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\Ivan-Parte.genruntimeconfig.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\Ivan-Parte\Ivan-Parte\obj\Debug\net6.0-windows\ref\Ivan-Parte.dll

@@ -1,0 +1,17 @@
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.csproj.AssemblyReference.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.Form1.resources
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.csproj.GenerateResource.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.AssemblyInfoInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.AssemblyInfo.cs
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.csproj.CoreCompileInputs.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\bin\Debug\net6.0-windows\AppObjetos.exe
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\bin\Debug\net6.0-windows\AppObjetos.deps.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\bin\Debug\net6.0-windows\AppObjetos.runtimeconfig.json
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\bin\Debug\net6.0-windows\AppObjetos.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\bin\Debug\net6.0-windows\AppObjetos.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\refint\AppObjetos.dll
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.pdb
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\AppObjetos.genruntimeconfig.cache
+C:\Users\alunotemp\Desktop\AndreJBS\C#\AppObjetos\AppObjetos\obj\Debug\net6.0-windows\ref\AppObjetos.dll
